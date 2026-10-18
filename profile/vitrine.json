@@ -102,6 +102,11 @@
       }
     },
     {
+      "repo": "roquefrito",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "runa",
       "tipo": "fora",
       "motivo": "privado"
