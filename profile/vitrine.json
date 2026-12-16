@@ -75,7 +75,17 @@
       "descricao": "O contrato entre o RoqueOS e um jogo: mount(el, host), as capacidades do host, hosts de desenvolvimento e de teste, e o jogo check. MIT."
     },
     {
+      "repo": "kasane",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "lumen",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "machi-musubi",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -91,6 +101,11 @@
     },
     {
       "repo": "prisma",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "rensa",
       "tipo": "fora",
       "motivo": "privado"
     },
