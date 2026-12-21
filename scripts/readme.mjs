@@ -5,17 +5,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { GRUPOS, ORG, manifesto } from "./jogos.mjs";
+import { descricao } from "./texto.mjs";
 
 const RAW =
   "https://raw.githubusercontent.com/roqueos-games/.github/main/profile";
 
-function descricao(j, idioma) {
-  const nome = j.nome[idioma];
-  let d = j.descricao[idioma].trim().replace(/\s+-\s+/g, ", ");
-  if (d.startsWith(`${nome}, `)) d = d.slice(nome.length + 2);
-  d = d.charAt(0).toUpperCase() + d.slice(1);
-  return /[.!?]$/.test(d) ? d : `${d}.`;
-}
 
 function tabela(slugs, idioma) {
   const [colJogo, colDesc, jogar] =
