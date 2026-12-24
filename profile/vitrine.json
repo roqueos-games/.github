@@ -80,6 +80,21 @@
       "motivo": "privado"
     },
     {
+      "repo": "kotsu",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "kumi",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "ludo",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "lumen",
       "tipo": "fora",
       "motivo": "privado"
@@ -90,12 +105,37 @@
       "motivo": "privado"
     },
     {
+      "repo": "mare-zero",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "miles-away",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "mochi-match",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "nejiko",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "nexo",
       "tipo": "fora",
       "motivo": "privado"
     },
     {
       "repo": "nova",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "pitatto",
       "tipo": "fora",
       "motivo": "privado"
     },
