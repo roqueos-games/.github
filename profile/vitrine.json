@@ -35,7 +35,32 @@
       "motivo": "privado"
     },
     {
+      "repo": "buraco-aberto",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "callofroque",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "carimbo-secreto",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "carrom",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "cota-900",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "crokinole",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -45,7 +70,27 @@
       "motivo": "privado"
     },
     {
+      "repo": "daifugo",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "damas",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "daruma-otoshi",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "doca-12",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "domino-de-varanda",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -55,12 +100,62 @@
       "motivo": "privado"
     },
     {
+      "repo": "escoba-15",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "farol",
       "tipo": "fora",
       "motivo": "privado"
     },
     {
+      "repo": "fecha-a-caixa",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "freecell",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "futebol-de-botao",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "garra-do-porto",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "go-captura",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "gomoku",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "gravura-do-dia",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "hasami-shogi",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "jogo-da-memoria",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "jogo-da-onca",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -76,6 +171,11 @@
     },
     {
       "repo": "kasane",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "koi-koi",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -115,6 +215,16 @@
       "motivo": "privado"
     },
     {
+      "repo": "mini-sudoku",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "mirantes",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "mochi-match",
       "tipo": "fora",
       "motivo": "privado"
@@ -135,7 +245,47 @@
       "motivo": "privado"
     },
     {
+      "repo": "oficina-de-sinos",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "ohajiki",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "oware",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "paciencia-golf",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "palavra-de-ida-e-volta",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "pescaria-de-luz",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "pitatto",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "pontes-de-mare",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "praia-das-conchas",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -146,6 +296,21 @@
     },
     {
       "repo": "rensa",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "ressaca-gp",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "reversi-eclipse",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "riichi-descarte",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -167,7 +332,17 @@
       "motivo": "privado"
     },
     {
+      "repo": "rua-de-papel",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "runa",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "shichi-narabe",
       "tipo": "fora",
       "motivo": "privado"
     },
@@ -187,12 +362,47 @@
       "motivo": "privado"
     },
     {
+      "repo": "surakarta",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "surto",
       "tipo": "fora",
       "motivo": "privado"
     },
     {
+      "repo": "tones-adventures",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "tora",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "tres-tacadas",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "trilha",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "truco-paulista",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "tsume-shogi",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
+      "repo": "vitrais-do-mercado",
       "tipo": "fora",
       "motivo": "privado"
     },
