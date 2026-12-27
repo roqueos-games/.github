@@ -140,6 +140,11 @@
       "motivo": "privado"
     },
     {
+      "repo": "gorfe",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "gravura-do-dia",
       "tipo": "fora",
       "motivo": "privado"
