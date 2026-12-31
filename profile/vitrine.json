@@ -25,6 +25,11 @@
       "motivo": "privado"
     },
     {
+      "repo": "azimute-90",
+      "tipo": "fora",
+      "motivo": "privado"
+    },
+    {
       "repo": "bex-runner",
       "tipo": "fora",
       "motivo": "privado"
